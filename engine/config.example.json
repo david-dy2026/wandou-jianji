@@ -1,0 +1,12 @@
+{
+  "ffmpeg": "/opt/homebrew/bin/ffmpeg",
+  "ffprobe": "/opt/homebrew/bin/ffprobe",
+  "doubao_api_url": "https://openspeech.bytedance.com/api/v3/auc/bigmodel/recognize/flash",
+  "doubao_api_key": "",
+  "doubao_resource_id": "volc.seedasr.auc",
+  "fonts": {
+    "songti": "/System/Library/Fonts/Supplemental/Songti.ttc",
+    "hiragino": "/System/Library/Fonts/Hiragino Sans GB.ttc",
+    "heiti": "/System/Library/Fonts/STHeiti Medium.ttc"
+  }
+}
